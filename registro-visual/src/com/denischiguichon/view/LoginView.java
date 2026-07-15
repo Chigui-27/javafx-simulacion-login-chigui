@@ -20,7 +20,6 @@ import javafx.scene.paint.Paint;
 import javafx.scene.control.PasswordField;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.GridPane;
-import com.denischiguichon.controller.
 
 public class LoginView extends BorderPane {
     private static LoginView instanciaLoginView;
